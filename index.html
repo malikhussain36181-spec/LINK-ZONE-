@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NOOR - LINK ZONE</title>
+<title>BAD GIRL - LINK ZONE</title>
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#050816;color:#fff;font-family:'Segoe UI',Arial,sans-serif;padding:16px}
@@ -39,12 +39,12 @@ ul{color:#bbb;line-height:1.6;font-size:14px}
 </style>
 </head>
 <body>
-<div class="topbar"><div class="logo">NOOR <span>LINK ZONE</span></div><div class="badge">● LIVE</div></div>
+<div class="topbar"><div class="logo">BAD GIRL <span>LINK ZONE</span></div><div class="badge">● LIVE</div></div>
 
 <div class="hero">
 <div style="font-size:40px">🔗</div>
 <h1>APNA GROUP<br><span>SHARE KARO</span></h1>
-<p>Apne WhatsApp group ka link bhejo, hum usko <b style="color:#fff">NOOR LINK ZONE</b> channel me share karenge.</p>
+<p>Apne WhatsApp group ka link bhejo, hum usko <b style="color:#fff">BAD GIRL LINK ZONE</b> channel me share karenge.</p>
 </div>
 
 <div class="card">
@@ -57,9 +57,9 @@ ul{color:#bbb;line-height:1.6;font-size:14px}
 </div>
 
 <div class="card">
-<h2>Step 1 - Channel Follow Karo</h2>
+<h2>Step 1 - Backup Channel Join Karo</h2>
 <p>Pehle backup channel join karo, phir neeche wala box khulega.</p>
-<a class="btn1" href="https://whatsapp.com/channel/0029VbEbxbc3QxRtHNLuYI1Y" target="_blank" onclick="unlockForm()">📢 Join Backup Channel</a>
+<a class="btn1" href="https://whatsapp.com/channel/0029Vb9b8bV1yT2DMR5QYV02" target="_blank" onclick="unlockForm()">📢 Join Backup Channel</a>
 <a class="link" onclick="unlockForm()">Already Joined? Tap here to continue 👇</a>
 <p id="unlockMsg" style="color:#ffe600;display:none">✅ Channel Joined! Ab neeche apna link paste karo.</p>
 </div>
@@ -69,7 +69,7 @@ ul{color:#bbb;line-height:1.6;font-size:14px}
 <p>Apne WhatsApp group ka invite link yahan paste karo:</p>
 <input id="linkInput" placeholder="https://chat.whatsapp.com/..." disabled>
 <button class="btn2" id="submitBtn" onclick="submitLink()" disabled>🚀 Submit Link</button>
-<div class="success" id="successBox">✅ Link Submit Ho Gaya! Tumhara link queue me aa gaya hai, jald hi NOOR LINK ZONE channel me share hoga.</div>
+<div class="success" id="successBox">✅ Link Submit Ho Gaya! Tumhara link queue me aa gaya hai, jald hi BAD GIRL LINK ZONE channel me share hoga.</div>
 <p style="font-size:13px">Pehle Step 1 wala Join Button dabao, tab ye box khulega.</p>
 </div>
 
@@ -79,9 +79,9 @@ ul{color:#bbb;line-height:1.6;font-size:14px}
 </div>
 
 <div class="card">
-<h2>NOOR Channel</h2>
+<h2>BAD GIRL Channel</h2>
 <p>Tumhara group isi channel me share hoga. Follow karo taake tumhara link live dekh sako.</p>
-<a class="btn1" href="https://whatsapp.com/channel/0029VbEbxbc3QxRtHNLuYI1Y" target="_blank">👀 Channel Kholo</a>
+<a class="btn1" href="https://whatsapp.com/channel/0029VbEbxbc3QxRtHNLuYI1Y" target="_blank">👀 Main Channel Kholo</a>
 </div>
 
 <div style="text-align:center;font-weight:900;letter-spacing:2px;color:#ffe600;margin:20px 0">KAISE KAAM KAREGA?</div>
@@ -96,10 +96,10 @@ ul{color:#bbb;line-height:1.6;font-size:14px}
 <li>Sirf chat.whatsapp.com wale links hi accept honge.</li>
 <li>Ek hi link dobara 6 ghante baad bhej sakte ho.</li>
 </ul>
-<p style="text-align:center;color:#777;font-size:13px">© NOOR LINK ZONE</p>
+<p style="text-align:center;color:#777;font-size:13px">© BAD GIRL LINK ZONE</p>
 
 <script>
-let links = JSON.parse(localStorage.getItem('noor_links') || '[]');
+let links = JSON.parse(localStorage.getItem('badgirl_links') || '[]');
 function renderLinks(){
 let box=document.getElementById('recentList');
 if(links.length==0){box.innerHTML='<p>Abhi koi link submit nahi hua.</p>';return;}
@@ -122,11 +122,11 @@ var v=document.getElementById('linkInput').value.trim();
 if(!v){alert('Pehle apna group link paste karo');return;}
 if(!v.includes('chat.whatsapp.com')){alert('Sirf WhatsApp group ka link - chat.whatsapp.com wala');return;}
 links.push(v);
-localStorage.setItem('noor_links',JSON.stringify(links));
+localStorage.setItem('badgirl_links',JSON.stringify(links));
 document.getElementById('successBox').style.display='block';
 document.getElementById('linkInput').value='';
 renderLinks();
 }
 </script>
 </body>
-                                                                                       </html>
+  </html>
