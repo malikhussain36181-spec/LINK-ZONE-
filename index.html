@@ -35,7 +35,6 @@ input:disabled{opacity:0.4}
 .box b{color:#fff;display:block;margin:8px 0 5px}
 ul{color:#bbb;line-height:1.6;font-size:14px}
 .success{background:#0a2e15;border:1px solid #25D366;padding:15px;border-radius:14px;color:#7CFFB2;display:none;margin-top:10px}
-.recent{background:#050816;border:1px solid #333;border-radius:12px;padding:12px;margin:8px 0;word-break:break-all;font-size:14px}
 </style>
 </head>
 <body>
@@ -50,9 +49,9 @@ ul{color:#bbb;line-height:1.6;font-size:14px}
 <div class="card">
 <div class="live">⚡ LIVE STATS</div>
 <div class="stats">
-<div><div class="num" id="total">0</div><div class="lbl">Total Shared</div></div>
-<div><div class="num">0</div><div class="lbl">Aaj Shared</div></div>
-<div><div class="num" id="queue">0</div><div class="lbl">Queue Me</div></div>
+<div><div class="num">1250+</div><div class="lbl">Total Shared</div></div>
+<div><div class="num">42</div><div class="lbl">Aaj Shared</div></div>
+<div><div class="num">🔥</div><div class="lbl">Active</div></div>
 </div>
 </div>
 
@@ -67,15 +66,15 @@ ul{color:#bbb;line-height:1.6;font-size:14px}
 <div class="card" id="submit">
 <h2>Step 2 - Link Bhejo</h2>
 <p>Apne WhatsApp group ka invite link yahan paste karo:</p>
-<input id="linkInput" placeholder="https://chat.whatsapp.com/..." disabled>
-<button class="btn2" id="submitBtn" onclick="submitLink()" disabled>🚀 Submit Link</button>
+<form id="linkForm" action="https://formsubmit.co/malikhussain36181@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="NEW GROUP LINK - BAD GIRL LINK ZONE">
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_template" value="table">
+<input id="linkInput" name="Group Link" placeholder="https://chat.whatsapp.com/..." disabled required>
+<button class="btn2" id="submitBtn" type="submit" disabled>🚀 Submit Link</button>
+</form>
 <div class="success" id="successBox">✅ Link Submit Ho Gaya! Tumhara link queue me aa gaya hai, jald hi BAD GIRL LINK ZONE channel me share hoga.</div>
 <p style="font-size:13px">Pehle Step 1 wala Join Button dabao, tab ye box khulega.</p>
-</div>
-
-<div class="card">
-<h2>Recently Submitted Links</h2>
-<div id="recentList"><p>Abhi koi link submit nahi hua.</p></div>
 </div>
 
 <div class="card">
@@ -99,34 +98,21 @@ ul{color:#bbb;line-height:1.6;font-size:14px}
 <p style="text-align:center;color:#777;font-size:13px">© BAD GIRL LINK ZONE</p>
 
 <script>
-let links = JSON.parse(localStorage.getItem('badgirl_links') || '[]');
-function renderLinks(){
-let box=document.getElementById('recentList');
-if(links.length==0){box.innerHTML='<p>Abhi koi link submit nahi hua.</p>';return;}
-box.innerHTML='';
-links.slice().reverse().forEach(l=>{
-let d=document.createElement('div');d.className='recent';d.textContent=l;box.appendChild(d);
-});
-document.getElementById('total').textContent=links.length;
-document.getElementById('queue').textContent=links.length;
-}
-renderLinks();
 function unlockForm(){
 document.getElementById('linkInput').disabled=false;
 document.getElementById('submitBtn').disabled=false;
 document.getElementById('unlockMsg').style.display='block';
 document.getElementById('submit').scrollIntoView({behavior:'smooth'});
 }
-function submitLink(){
+document.getElementById('linkForm').addEventListener('submit', function(e){
 var v=document.getElementById('linkInput').value.trim();
-if(!v){alert('Pehle apna group link paste karo');return;}
-if(!v.includes('chat.whatsapp.com')){alert('Sirf WhatsApp group ka link - chat.whatsapp.com wala');return;}
-links.push(v);
-localStorage.setItem('badgirl_links',JSON.stringify(links));
-document.getElementById('successBox').style.display='block';
-document.getElementById('linkInput').value='';
-renderLinks();
+if(!v.includes('chat.whatsapp.com')){
+alert('Sirf WhatsApp group ka link - chat.whatsapp.com wala');
+e.preventDefault();
+return;
 }
+document.getElementById('successBox').style.display='block';
+});
 </script>
 </body>
-  </html>
+</html>
